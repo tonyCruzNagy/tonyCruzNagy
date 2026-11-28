@@ -1,4 +1,4 @@
-### Antonio Cruz Nagy
+## Antonio Cruz Nagy
 
 Full-stack engineer. I build and operate production software, from architecture design through deployment and operations.
 
@@ -18,7 +18,7 @@ I also write software for industrial environments: real-time computer vision, ro
 
 ---
 
-**Stack**
+### Stack
 
 <p>
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
@@ -34,6 +34,6 @@ I also write software for industrial environments: real-time computer vision, ro
 
 ---
 
-**Links**
+### Links
 
 [CV (ES/EN)](https://github.com/tonyCruzNagy/cv) · [LinkedIn](https://linkedin.com/in/antonio-cruz-nagy)
