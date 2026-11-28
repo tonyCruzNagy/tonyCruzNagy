@@ -6,6 +6,16 @@ Full-stack engineer. I build and operate production software, from architecture 
 
 I also write software for industrial environments: real-time computer vision, robotics orchestration and geometric optimization.
 
+### Case studies
+
+|  | Case study | What it shows |
+|:--:|---|---|
+| **01** | [Flutter web to Nuxt in three months](https://github.com/tonyCruzNagy/case-studies/blob/main/01-flutter-to-nuxt.md) | An architecture decision and the discipline not to overreach |
+| **02** | [An agent that opens its own pull requests](https://github.com/tonyCruzNagy/case-studies/blob/main/02-agentic-maintenance-loop.md) | AI in a loop that still ends at a human gate |
+| **03** | [Computer vision on a factory floor](https://github.com/tonyCruzNagy/case-studies/blob/main/03-realtime-vision.md) | Real-time inference where there is no cloud to call |
+| **04** | [A warehouse-native data pipeline with Dataform](https://github.com/tonyCruzNagy/case-studies/blob/main/04-dataform-bigquery.md) | Rules first, model second, assertions in CI |
+| **05** | [Developing for a robot you can only borrow](https://github.com/tonyCruzNagy/case-studies/blob/main/05-robot-you-can-only-borrow.md) | Designing a boundary you do not control |
+
 ---
 
 **Stack**
